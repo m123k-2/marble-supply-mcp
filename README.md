@@ -1,0 +1,64 @@
+# MARBLE.SUPPLY — Portuguese Stone
+
+[Open the catalogue](https://mcp.marble.supply/) · [Português](https://mcp.marble.supply/pt/) · [Suomi](https://mcp.marble.supply/fi/) · [Material data sheets](https://marble.supply/materials/)
+
+Compare four Portuguese marbles and Lioz limestone, estimate stone quantities and net weight, and prepare a sample or quote request. The public catalogue is available in 19 languages.
+
+This repository contains connection instructions and configuration for a hosted MCP service. The server runs at MARBLE.SUPPLY. There is no local software package to install.
+
+## Connect
+
+Choose Streamable HTTP in your MCP client and enter **`https://mcp.marble.supply/mcp`**. No MARBLE.SUPPLY account, API key or authentication header is required. The endpoint accepts MCP requests over HTTP POST. For a browser, use the [interactive setup guide](https://mcp.marble.supply/).
+
+### Codex
+
+```sh
+codex mcp add marble_supply --url https://mcp.marble.supply/mcp
+```
+
+### Claude Code
+
+```sh
+claude mcp add --scope local --transport http marble_supply https://mcp.marble.supply/mcp
+```
+
+Start a new session in that project after adding the server.
+
+### Cursor and VS Code with Copilot
+
+For Cursor, merge this entry into `.cursor/mcp.json`. For the VS Code Copilot harness, use the workspace-root `.mcp.json` and add `"type": "http"` to the server entry. Preserve your existing servers. The setup guide has separate copyable examples for [Cursor](https://mcp.marble.supply/#setup-3) and [VS Code](https://mcp.marble.supply/#setup-4).
+
+```json
+{
+  "mcpServers": {
+    "marble_supply": {
+      "url": "https://mcp.marble.supply/mcp"
+    }
+  }
+}
+```
+
+## Try a project
+
+- Compare Estremoz Corrente and Estremoz Cinzento for a hotel lobby. Link the data sheets and list any missing specifications.
+- Estimate the net weight of 120 m² of Ruivina at 20 mm with an 8% allowance. Exclude packaging.
+- Prepare a sample request for Pele de Tigre slabs. Give me the Portuguese link to review.
+
+The weight example uses 129.6 m² and a published density of 2,720 kg/m³. The estimated stone weight is 7,050.24 kg before packing. Apply the allowance once.
+
+## Eight read-only tools
+
+| Tool | Purpose |
+| --- | --- |
+| `search_marble` | Find stones by name, origin or description. Omit the query to list all five. |
+| `get_material_specs` | Read a technical sheet and its source. Missing values remain unknown. |
+| `compare_materials` | Compare selected stones using published properties. |
+| `get_finishes` | Review published finishes. |
+| `calculate_quantity` | Estimate area including a specified allowance. |
+| `calculate_weight` | Calculate net stone weight from the stone, area, thickness and allowance. |
+| `prepare_sample_request` | Return a sample form link for buyer review. |
+| `prepare_quote_request` | Return a quote form link for buyer review. |
+
+Keep contact information out of tool calls. The buyer enters it on the website, reviews the request and decides whether to send it. Confirm suitability, pricing, availability, packaging and delivery with the sales team. Images are illustrations.
+
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/supply.marble%2Fportuguese-stone/versions/1.0.0) · [Glama](https://glama.ai/mcp/connectors/supply.marble/portuguese-stone) · [Privacy](https://marble.supply/privacy/) · [Contact sales](https://marble.supply/#contact)
