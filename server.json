@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "supply.marble/portuguese-stone",
+  "title": "MARBLE.SUPPLY — Portuguese Stone",
+  "description": "Compare Portuguese marble and limestone, estimate quantities and prepare sample or quote requests.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.marble.supply/",
+  "icons": [
+    {
+      "src": "https://marble.supply/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.marble.supply/mcp"
+    }
+  ]
+}
