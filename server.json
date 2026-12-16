@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "supply.marble/portuguese-stone",
   "title": "MARBLE.SUPPLY — Portuguese Stone",
-  "description": "Compare Portuguese marble and limestone, estimate quantities and prepare sample or quote requests.",
-  "version": "1.0.0",
+  "description": "Compare stone cutting layouts, slab yield and piece weights for Portuguese marble and limestone.",
+  "version": "1.3.0",
   "websiteUrl": "https://mcp.marble.supply/",
   "icons": [
     {
