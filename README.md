@@ -1,5 +1,7 @@
 # MARBLE.SUPPLY — Portuguese Stone
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-m123k-2-marble-supply-mcp-ac76c208/badge.svg)](https://www.tensorblock.co/mcp/servers/github-m123k-2-marble-supply-mcp-ac76c208)
+
 [Open the catalogue](https://mcp.marble.supply/) · [Português](https://mcp.marble.supply/pt/) · [Suomi](https://mcp.marble.supply/fi/) · [Material data sheets](https://marble.supply/materials/)
 
 Compare slab layouts, estimate net weight and prepare a cut list for a hotel wall, bathroom vanities or restaurant tables. Explore four Portuguese marbles and Lioz limestone. The public catalogue is available in 19 languages.
